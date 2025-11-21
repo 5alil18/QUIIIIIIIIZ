@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Créer un Quiz Personnalisé</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0e7ef 100%);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;           /* Agrandit la largeur */
+            margin: 40px auto;
+            background: rgba(255,255,255,0.92); /* Légère transparence */
+            border-radius: 22px;        /* Coins plus arrondis */
+            box-shadow: 0 8px 32px rgba(60, 72, 88, 0.18);
+            padding: 48px 48px 38px 48px; /* Plus d'espace intérieur */
+        }
+        h2 {
+            text-align: center;
+            color: #2d3a4b;
+            margin-bottom: 24px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        .question-block {
+            margin-bottom: 22px;
+            padding: 22px 20px 16px 20px;
+            border-radius: 12px;
+            background: #f4f7fb;
+            border: 1px solid #e3e8f0;
+            box-shadow: 0 2px 8px rgba(60, 72, 88, 0.06);
+            position: relative;
+        }
+        .question-block label {
+            display: block;
+            margin-top: 10px;
+            color: #3a4a5d;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        .question-block input[type="text"],
+        .question-block input[type="number"] {
+            width: 100%;
+            padding: 9px 12px;
+            margin-top: 4px;
+            border: 1px solid #cfd8e3;
+            border-radius: 6px;
+            font-size: 15px;
+            background: #fff;
+            transition: border 0.2s;
+        }
+        .question-block input:focus {
+            border-color: #5b9df9;
+            outline: none;
+        }
+        .btn-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 18px;
+        }
+        button {
+            background: linear-gradient(90deg, #5b9df9 0%, #3a7bd5 100%);
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            padding: 11px 22px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(60, 72, 88, 0.08);
+            transition: background 0.2s, transform 0.1s;
+        }
+        button:hover {
+            background: linear-gradient(90deg, #3a7bd5 0%, #5b9df9 100%);
+            transform: translateY(-2px) scale(1.03);
+        }
+        h3 {
+            color: #2d3a4b;
+            margin-top: 36px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        #quizOutput {
+            background: #f4f7fb;
+            border-radius: 8px;
+            padding: 18px;
+            font-size: 15px;
+            color: #2d3a4b;
+            border: 1px solid #e3e8f0;
+            min-height: 60px;
+            margin-top: 8px;
+            overflow-x: auto;
+        }
+        .container > * {
+    margin-right: 24px;
+}
+
+@media (max-width: 700px) {
+    .container > * {
+        margin-right: 0;
+    }
+}
+        @media (max-width: 700px) {
+            .container {
+                padding: 18px 8px 18px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Créer votre Quiz Personnalizé</h2>
+        <form id="quizForm">
+            <div id="questionsContainer"></div>
+            <div class="btn-row">
+                <button type="button" onclick="addQuestion()">Ajouter une question</button>
+                <button type="submit">Enregistrer le quiz</button>
+            </div>
+        </form>
+
+    </div>
+    <script>
+        let questionCount = 0;
+
+        function addQuestion() {
+            questionCount++;
+            const container = document.getElementById('questionsContainer');
+            const div = document.createElement('div');
+            div.className = 'question-block';
+            div.innerHTML = `
+        <div style="display: flex; align-items: center; gap: 32px; margin-bottom: 10px;">
+            <div style="flex: 1;">
+                <label>Question ${questionCount} :</label>
+                <input type="text" name="question${questionCount}" placeholder="Entrez la question" required>
+            </div>
+            <div style="width: 110px; margin-left: 24px;">
+                <label style="margin-top:0;">Note :</label>
+                <input type="number" name="q${questionCount}note" min="1" max="100" value="1" required>
+            </div>
+        </div>
+        <label>Réponse 1 :</label>
+        <input type="text" name="q${questionCount}a1" placeholder="Réponse 1" required>
+        <label>Réponse 2 :</label>
+        <input type="text" name="q${questionCount}a2" placeholder="Réponse 2" required>
+        <label>Réponse 3 :</label>
+        <input type="text" name="q${questionCount}a3" placeholder="Réponse 3" required>
+        <label>Bonne réponse (1, 2 ou 3) :</label>
+        <input type="number" name="q${questionCount}correct" min="1" max="3" required>
+        <div style="display: flex; justify-content: flex-end; margin-top: 14px;">
+            <button type="button" class="remove-btn" onclick="removeQuestion(this)" style="background:#e74c3c;padding:6px 18px;font-size:15px;">Supprimer</button>
+        </div>
+    `;
+            container.appendChild(div);
+        }
+
+        function removeQuestion(btn) {
+            const block = btn.closest('.question-block');
+            if (block) block.remove();
+        }
+        // Ajoute un champ pour le temps du quiz en haut du formulaire
+        window.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('quizForm');
+            const timeDiv = document.createElement('div');
+            timeDiv.className = 'question-block';
+            timeDiv.style.marginBottom = '28px';
+            timeDiv.innerHTML = `
+            <label for="quizTime">Temps du quiz (en minutes) :</label>
+            <input type="number" id="quizTime" name="quizTime" min="1" max="300" value="10" required>
+            `;
+            form.insertBefore(timeDiv, form.firstChild);
+        });
+        addQuestion();
+    </script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="intermediarereact.css">
+    <link rel="stylesheet" href="quiz-timer.css">
+    <link rel="stylesheet" href="aos/aos.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Quiz React Intermédiaire</title>
+</head>
+<body>
+    <div class="orange"></div>
+    <div class="disactiver"></div>
+    <div></div>
+
+    <!-- Time Selection Modal -->
+    <div id="timeModal" class="time-modal">
+        <div class="time-modal-content">
+            <h2>Sélectionnez votre temps</h2>
+            <p>Choisissez le temps pour compléter le quiz:</p>
+            <div class="time-options">
+                <button class="time-btn" data-time="1" data-multiplier="1">1 minute (100% des points)</button>
+                <button class="time-btn" data-time="5" data-multiplier="0.3">5 minutes (30% des points)</button>
+                <button class="time-btn" data-time="7" data-multiplier="0.5">7 minutes (50% des points)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="timer" class="timer"></div>
+
+    <div id="conatainer">
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quelle est la méthode du cycle de vie React appelée après le premier rendu ?</p>
+            <div class="reponds">
+                <button class="r correct">componentDidMount</button>
+                <button class="r false">componentWillMount</button>
+                <button class="r false">componentDidUpdate</button>
+                <button class="r false">componentWillUpdate</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment passer des données d'un composant parent à un composant enfant ?</p>
+            <div class="reponds">
+                <button class="r correct">Props</button>
+                <button class="r false">State</button>
+                <button class="r false">Context</button>
+                <button class="r false">Redux</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quelle méthode est utilisée pour mettre à jour l'état d'un composant ?</p>
+            <div class="reponds">
+                <button class="r correct">setState</button>
+                <button class="r false">updateState</button>
+                <button class="r false">changeState</button>
+                <button class="r false">modifyState</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Qu'est-ce que le "Virtual DOM" en React ?</p>
+            <div class="reponds">
+                <button class="r correct">Une représentation légère du DOM réel</button>
+                <button class="r false">Un nouveau type de DOM</button>
+                <button class="r false">Une base de données</button>
+                <button class="r false">Un composant React</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment créer un composant React ?</p>
+            <div class="reponds">
+                <button class="r correct">class ou function</button>
+                <button class="r false">object</button>
+                <button class="r false">module</button>
+                <button class="r false">interface</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quelle est la différence entre state et props ?</p>
+            <div class="reponds">
+                <button class="r correct">State est mutable, props sont immutables</button>
+                <button class="r false">State est immutable, props sont mutables</button>
+                <button class="r false">Il n'y a pas de différence</button>
+                <button class="r false">Les deux sont mutables</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment gérer les événements en React ?</p>
+            <div class="reponds">
+                <button class="r correct">onClick={handleClick}</button>
+                <button class="r false">onclick="handleClick()"</button>
+                <button class="r false">on-click={handleClick}</button>
+                <button class="r false">onClick="handleClick"</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Qu'est-ce que JSX ?</p>
+            <div class="reponds">
+                <button class="r correct">Une extension de syntaxe JavaScript</button>
+                <button class="r false">Un nouveau langage de programmation</button>
+                <button class="r false">Un framework JavaScript</button>
+                <button class="r false">Une bibliothèque CSS</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-timer.js"></script>
+    <script src="intermediarereact.js"></script>
+    <script src="aos/aos.js"></script>
+    <script>
+        AOS.init({
+            easing: 'ease-in-out'
+        });
+    </script>
+</body>
+</html>

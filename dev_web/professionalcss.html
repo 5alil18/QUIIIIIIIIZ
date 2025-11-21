@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="professionalcss.css">
+    <link rel="stylesheet" href="quiz-timer.css">
+    <link rel="stylesheet" href="aos/aos.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Quiz CSS Professionnel</title>
+</head>
+<body>
+    <div class="orange"></div>
+    <div class="disactiver"></div>
+    <div></div>
+
+    <!-- Time Selection Modal -->
+    <div id="timeModal" class="time-modal">
+        <div class="time-modal-content">
+            <h2>Sélectionnez votre temps</h2>
+            <p>Choisissez le temps pour compléter le quiz:</p>
+            <div class="time-options">
+                <button class="time-btn" data-time="1" data-multiplier="1">1 minute (100% des points)</button>
+                <button class="time-btn" data-time="5" data-multiplier="0.3">5 minutes (30% des points)</button>
+                <button class="time-btn" data-time="7" data-multiplier="0.5">7 minutes (50% des points)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="timer" class="timer"></div>
+
+    <div id="conatainer">
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quelle propriété CSS est utilisée pour créer des animations personnalisées ?</p>
+            <div class="reponds">
+                <button class="r correct">@keyframes</button>
+                <button class="r false">@animation</button>
+                <button class="r false">@motion</button>
+                <button class="r false">@movement</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment implémenter une grille CSS responsive sans media queries ?</p>
+            <div class="reponds">
+                <button class="r correct">grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));</button>
+                <button class="r false">grid-template: auto;</button>
+                <button class="r false">grid-columns: responsive;</button>
+                <button class="r false">grid: auto-responsive;</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quelle propriété CSS permet de créer un masque sur un élément ?</p>
+            <div class="reponds">
+                <button class="r correct">mask-image</button>
+                <button class="r false">clip-path</button>
+                <button class="r false">filter</button>
+                <button class="r false">overlay</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment optimiser les performances des animations CSS ?</p>
+            <div class="reponds">
+                <button class="r correct">transform: translate3d(0,0,0);</button>
+                <button class="r false">animation-speed: fast;</button>
+                <button class="r false">performance: high;</button>
+                <button class="r false">optimize: true;</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quelle propriété CSS permet de créer des variables personnalisées ?</p>
+            <div class="reponds">
+                <button class="r correct">--ma-variable: valeur;</button>
+                <button class="r false">$ma-variable: valeur;</button>
+                <button class="r false">@variable: valeur;</button>
+                <button class="r false">var(ma-variable): valeur;</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment créer un effet de parallaxe en CSS pur ?</p>
+            <div class="reponds">
+                <button class="r correct">perspective: 1px; transform-style: preserve-3d;</button>
+                <button class="r false">parallax: enable;</button>
+                <button class="r false">scroll-effect: parallax;</button>
+                <button class="r false">transform: parallax;</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quelle propriété CSS permet de contrôler l'ordre d'empilement des éléments en 3D ?</p>
+            <div class="reponds">
+                <button class="r correct">transform-style: preserve-3d;</button>
+                <button class="r false">z-index: 3d;</button>
+                <button class="r false">layer-order: preserve;</button>
+                <button class="r false">stack-style: 3d;</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment créer un thème sombre avec CSS ?</p>
+            <div class="reponds">
+                <button class="r correct">@media (prefers-color-scheme: dark) { }</button>
+                <button class="r false">@theme: dark { }</button>
+                <button class="r false">@dark-mode { }</button>
+                <button class="r false">@color-scheme: dark { }</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-timer.js"></script>
+    <script src="professionalcss.js"></script>
+    <script src="aos/aos.js"></script>
+    <script>
+        AOS.init({
+            easing: 'ease-in-out'
+        });
+    </script>
+</body>
+</html>

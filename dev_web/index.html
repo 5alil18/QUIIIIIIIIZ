@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page d'Accueil - Quiz</title>
+  <link rel="stylesheet" href="accueille.css" />
+  <link rel="stylesheet" href="aos/aos.css" />
+  <link rel="stylesheet" href="responsive.css" />
+  </head>
+<body>
+
+  
+
+  <main class="main" data-aos="zoom-in" data-aos-duration="1000" data-aos-easing="linear"> 
+    <form class="quiz-form" id="quizForm">
+      <h2 id="animatedText" class="typewriter">Commencez votre Quiz</h2>
+      <div class="radio-group">
+        <label id="h">
+          <input type="radio" name="language" value="html" required>
+          <img src="foto/html-5.png" alt="HTML" class="language-icon"> HTML
+        </label>
+        <label id="hh">
+          <input type="radio" name="language" value="css">
+          <img src="foto/css-3.png" alt="CSS" class="language-icon"> CSS
+        </label>
+        <label id="hhh">
+          <input type="radio" name="language" value="javascript">
+          <img src="foto/js.png" alt="JavaScript" class="language-icon"> JavaScript
+        </label>
+        <label id="hhhh">
+          <input type="radio" name="language" value="react">
+          <img src="foto/atom.png" alt="React" class="language-icon"> React
+        </label>
+      </div>
+
+      <select id="niveau" required>
+        <option value="" disabled selected>Choisissez un niveau</option>
+        <option value="debutant">Débutant</option>
+        <option value="intermediaire">Intermédiaire</option>
+        <option value="professionnel">Professionnel</option>
+      </select>
+
+      <button type="submit" class="btn">Valider</button>
+    </form>
+  </main>
+
+  <script src="acceuille.js"></script>
+  <script src="aos/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

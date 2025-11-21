@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="debutantreact.css">
+    <link rel="stylesheet" href="quiz-timer.css">
+    <link rel="stylesheet" href="aos/aos.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Quiz React Débutant</title>
+    <style>
+        .time-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+        .time-modal-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .time-options {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .time-btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background: #61dafb;
+            color: white;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .time-btn:hover {
+            background: #4fa8c7;
+        }
+        .timer {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #61dafb;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        #conatainer {
+            padding-top: 80px;
+        }
+    </style>
+</head>
+<body>
+    <div class="orange"></div>
+    <div class="disactiver"></div>
+    <div></div>
+
+    <!-- Time Selection Modal -->
+    <div id="timeModal" class="time-modal">
+        <div class="time-modal-content">
+            <h2>Sélectionnez votre temps</h2>
+            <p>Choisissez le temps pour compléter le quiz:</p>
+            <div class="time-options">
+                <button class="time-btn" data-time="1" data-multiplier="1">1 minute (100% des points)</button>
+                <button class="time-btn" data-time="5" data-multiplier="0.3">5 minutes (30% des points)</button>
+                <button class="time-btn" data-time="7" data-multiplier="0.5">7 minutes (50% des points)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="timer" class="timer"></div>
+
+    <div id="conatainer">
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Qu'est-ce que React ?</p>
+            <div class="reponds">
+                <button class="r correct">Une bibliothèque JavaScript pour créer des interfaces utilisateur</button>
+                <button class="r false">Un langage de programmation</button>
+                <button class="r false">Un serveur web</button>
+                <button class="r false">Un système de gestion de base de données</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment créer un composant React basique ?</p>
+            <div class="reponds">
+                <button class="r correct">function MonComposant() { return <div>Hello</div>; }</button>
+                <button class="r false">component MonComposant { }</button>
+                <button class="r false">new React.Component()</button>
+                <button class="r false">create.Component()</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment importer React dans un fichier ?</p>
+            <div class="reponds">
+                <button class="r correct">import React from 'react';</button>
+                <button class="r false">require('react');</button>
+                <button class="r false">include React;</button>
+                <button class="r false">using React;</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Qu'est-ce qu'un état (state) dans React ?</p>
+            <div class="reponds">
+                <button class="r correct">Un objet qui contient des données qui peuvent changer</button>
+                <button class="r false">Une fonction pure</button>
+                <button class="r false">Un composant statique</button>
+                <button class="r false">Une propriété en lecture seule</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment passer des données à un composant enfant ?</p>
+            <div class="reponds">
+                <button class="r correct">Via les props</button>
+                <button class="r false">Via l'état global</button>
+                <button class="r false">Via une variable globale</button>
+                <button class="r false">Via une fonction callback</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Qu'est-ce que JSX ?</p>
+            <div class="reponds">
+                <button class="r correct">Une extension de syntaxe pour JavaScript qui permet d'écrire du HTML</button>
+                <button class="r false">Un nouveau langage de programmation</button>
+                <button class="r false">Un framework JavaScript</button>
+                <button class="r false">Un préprocesseur CSS</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment gérer les événements dans React ?</p>
+            <div class="reponds">
+                <button class="r correct">onClick={handleClick}</button>
+                <button class="r false">onclick="handleClick()"</button>
+                <button class="r false">on-click="handleClick"</button>
+                <button class="r false">@click="handleClick"</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment créer un hook d'état dans React ?</p>
+            <div class="reponds">
+                <button class="r correct">const [count, setCount] = useState(0);</button>
+                <button class="r false">this.state = { count: 0 };</button>
+                <button class="r false">let state = new State(0);</button>
+                <button class="r false">const state = { count: 0 };</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-timer.js"></script>
+    <script src="debutantreact.js"></script>
+    <script src="aos/aos.js"></script>
+    <script>
+        AOS.init({
+            easing: 'ease-in-out'
+        });
+    </script>
+</body>
+</html> 

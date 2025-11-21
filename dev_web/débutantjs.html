@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="débutantjs.css">
+    <link rel="stylesheet" href="quiz-timer.css">
+    <link rel="stylesheet" href="aos/aos.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Quiz JavaScript Débutant</title>
+</head>
+<body>
+    <div class="orange"></div>
+    <div class="disactiver"></div>
+    <div></div>
+
+    <!-- Time Selection Modal -->
+    <div id="timeModal" class="time-modal">
+        <div class="time-modal-content">
+            <h2>Sélectionnez votre temps</h2>
+            <p>Choisissez le temps pour compléter le quiz:</p>
+            <div class="time-options">
+                <button class="time-btn" data-time="1" data-multiplier="1">1 minute (100% des points)</button>
+                <button class="time-btn" data-time="5" data-multiplier="0.3">5 minutes (30% des points)</button>
+                <button class="time-btn" data-time="7" data-multiplier="0.5">7 minutes (50% des points)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="timer" class="timer"></div>
+    <div  id="conatainer">
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Que signifie le mot-clé "var" en JavaScript ?</p>
+            <div class="reponds">
+            <button class="r correct">Déclare une variable</button>
+            <button class="r false">Déclare une fonction</button>
+            <button class="r false">Déclare une constante</button>
+            <button class="r false">Déclare une classe</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel est le résultat de 2 + "2" en JavaScript ?</p>
+            <div class="reponds">
+            <button class="r correct">"22"</button>
+            <button class="r false">4</button>
+            <button class="r false">NaN</button>
+            <button class="r false">Erreur</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel mot-clé est utilisé pour créer une fonction en JavaScript ?</p>
+            <div class="reponds">
+            <button class="r correct">function</button>
+            <button class="r false">func</button>
+            <button class="r false">def</button>
+            <button class="r false">create</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel est le type de données de "true" en JavaScript ?</p>
+            <div class="reponds">
+            <button class="r correct">boolean</button>
+            <button class="r false">string</button>
+            <button class="r false">number</button>
+            <button class="r false">object</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment afficher un message dans la console en JavaScript ?</p>
+            <div class="reponds">
+            <button class="r correct">console.log()</button>
+            <button class="r false">print()</button>
+            <button class="r false">echo()</button>
+            <button class="r false">log()</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel opérateur est utilisé pour comparer la valeur et le type en JavaScript ?</p>
+            <div class="reponds">
+            <button class="r correct">===</button>
+            <button class="r false">==</button>
+            <button class="r false">=</button>
+            <button class="r false">!=</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment déclarer une constante en JavaScript ?</p>
+            <div class="reponds">
+            <button class="r correct">const</button>
+            <button class="r false">var</button>
+            <button class="r false">let</button>
+            <button class="r false">constant</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel est le résultat de typeof null en JavaScript ?</p>
+            <div class="reponds">
+            <button class="r correct">"object"</button>
+            <button class="r false">"null"</button>
+            <button class="r false">"undefined"</button>
+            <button class="r false">"string"</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-timer.js"></script>
+    <script src="débutantjs.js"></script>
+    <script src="aos/aos.js"></script>
+    <script>
+        AOS.init({
+            easing: 'ease-in-out'
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page d'Accueil - Quiz</title>
+  <link rel="stylesheet" href="bdd.css" />
+  <link rel="stylesheet" href="aos/aos.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <main class="main" data-aos="zoom-in" data-aos-duration="1000" data-aos-easing="linear"> 
+    <form class="quiz-form" id="quizForm">
+      <h2 id="animatedText" class="typewriter">Commencez votre quiz bdd</h2>
+      <div class="radio-group">
+        <label id="hhh">
+          <input type="radio" name="language" value="nosql">
+          <img src="foto/Nosql.jpg" alt="NoSQL" class="language-icon"> Nosql
+        </label>
+        
+        <label id="hhhh">
+          <input type="radio" name="language" value="sql">
+          <img src="foto/sql.jpg" alt="SQL" class="language-icon"> sql
+        </label>
+      </div>
+
+      <select id="niveau" required>
+        <option value="" disabled selected>Choisissez un niveau</option>
+        <option value="debutant">Débutant</option>
+        <option value="intermediaire">Intermédiaire</option>
+        <option value="professionnel">Professionnel</option>
+      </select>
+
+      <button type="submit" class="btn">Valider</button>
+    </form>
+  </main>
+
+  
+  <div id="nosqlModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Choisissez une catégorie NoSQL</h2>
+      <div class="category-grid">
+        <div class="category-item" data-value="mongodb">
+          <span>MongoDB</span>
+        </div>
+        <div class="category-item" data-value="cassandra">
+          <span>Cassandra</span>
+        </div>
+        <div class="category-item" data-value="redis">
+          <span>Redis</span>
+        </div>
+        <div class="category-item" data-value="couchdb">
+          <span>CouchDB</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="sqlModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Choisissez une catégorie SQL</h2>
+      <div class="category-grid">
+        <div class="category-item" data-value="mysql">
+          <span>MySQL</span>
+        </div>
+        <div class="category-item" data-value="postgresql">
+          <span>PostgreSQL</span>
+        </div>
+        <div class="category-item" data-value="oracle">
+          <span>Oracle</span>
+        </div>
+        <div class="category-item" data-value="sqlserver">
+          <span>SQL Server</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="bdd.js"></script>
+  <script src="aos/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

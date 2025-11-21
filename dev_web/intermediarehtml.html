@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="intermediarehtml.css">
+    <link rel="stylesheet" href="quiz-timer.css">
+    <link rel="stylesheet" href="aos/aos.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Quiz HTML Intermédiaire</title>
+</head>
+
+<body>
+    <div class="orange"></div>
+    <div class="disactiver"></div>
+    <div></div>
+
+    <!-- Time Selection Modal -->
+    <div id="timeModal" class="time-modal">
+        <div class="time-modal-content">
+            <h2>Sélectionnez votre temps</h2>
+            <p>Choisissez le temps pour compléter le quiz:</p>
+            <div class="time-options">
+                <button class="time-btn" data-time="1" data-multiplier="1">1 minute (100% des points)</button>
+                <button class="time-btn" data-time="5" data-multiplier="0.3">5 minutes (30% des points)</button>
+                <button class="time-btn" data-time="7" data-multiplier="0.5">7 minutes (50% des points)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="timer" class="timer"></div>
+
+    <div id="conatainer">
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment définir une classe en HTML ?</p>
+            <div class="reponds">
+                <button class="r correct">Avec l'attribut class</button>
+                <button class="r false">Avec l'attribut id</button>
+                <button class="r false">Avec l'attribut style</button>
+                <button class="r false">Avec l'attribut div</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément HTML est utilisé pour définir une section de navigation ?</p>
+            <div class="reponds">
+                <button class="r correct">nav</button>
+                <button class="r false">section</button>
+                <button class="r false">article</button>
+                <button class="r false">aside</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel attribut HTML est utilisé pour définir un identifiant unique pour un élément ?</p>
+            <div class="reponds">
+                <button class="r correct">id</button>
+                <button class="r false">class</button>
+                <button class="r false">name</button>
+                <button class="r false">key</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément HTML est utilisé pour définir une zone de contenu indépendant ?</p>
+            <div class="reponds">
+                <button class="r correct">article</button>
+                <button class="r false">section</button>
+                <button class="r false">div</button>
+                <button class="r false">aside</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément HTML est utilisé pour définir une légende pour un champ de formulaire ?</p>
+            <div class="reponds">
+                <button class="r correct">legend</button>
+                <button class="r false">label</button>
+                <button class="r false">caption</button>
+                <button class="r false">title</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément HTML est utilisé pour définir une liste de choix dans un formulaire ?</p>
+            <div class="reponds">
+                <button class="r correct">select</button>
+                <button class="r false">option</button>
+                <button class="r false">input</button>
+                <button class="r false">datalist</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément HTML est utilisé pour définir une zone de texte multiligne ?</p>
+            <div class="reponds">
+                <button class="r correct">textarea</button>
+                <button class="r false">input</button>
+                <button class="r false">text</button>
+                <button class="r false">pre</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément HTML est utilisé pour définir une section de contenu principal ?</p>
+            <div class="reponds">
+                <button class="r correct">main</button>
+                <button class="r false">header</button>
+                <button class="r false">footer</button>
+                <button class="r false">section</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-timer.js"></script>
+    <script src="intermediarehtml.js"></script>
+    <script src="aos/aos.js"></script>
+    <script>
+        AOS.init({
+            easing: 'ease-in-out'
+        });
+    </script>
+</body>
+
+</html>

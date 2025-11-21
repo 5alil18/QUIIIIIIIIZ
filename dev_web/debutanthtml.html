@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="débutantcss.css">
+    <link rel="stylesheet" href="quiz-timer.css">
+    <link rel="stylesheet" href="aos/aos.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Quiz HTML Débutant</title>
+</head>
+<body>
+    <div class="orange"></div>
+    <div class="disactiver"></div>
+    <div></div>
+
+    <!-- Time Selection Modal -->
+    <div id="timeModal" class="time-modal">
+        <div class="time-modal-content">
+            <h2>Sélectionnez votre temps</h2>
+            <p>Choisissez le temps pour compléter le quiz:</p>
+            <div class="time-options">
+                <button class="time-btn" data-time="1" data-multiplier="1">1 minute (100% des points)</button>
+                <button class="time-btn" data-time="5" data-multiplier="0.3">5 minutes (30% des points)</button>
+                <button class="time-btn" data-time="7" data-multiplier="0.5">7 minutes (50% des points)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="timer" class="timer"></div>
+
+    <div id="conatainer">
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Que signifie HTML ?</p>
+            <div class="reponds">
+                <button class="r correct">Hyper Text Markup Language</button> 
+                <button class="r false">Hyper Transfer Markup Language</button>
+                <button class="r false">High Tech Modern Language</button>
+                <button class="r false">Home Tool Markup Language</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel est l'élément racine d'un document HTML ?</p>
+            <div class="reponds">
+                <button class="r false">head</button>
+                <button class="r false">body</button>
+                <button class="r correct">html</button>
+                <button class="r false">title</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel attribut est utilisé pour définir un lien hypertexte ?</p>
+            <div class="reponds">
+                <button class="r false">src</button>
+                <button class="r false">link</button>
+                <button class="r false">rel</button>
+                <button class="r correct">href</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément est utilisé pour insérer une image dans un document HTML ?</p>
+            <div class="reponds">
+                <button class="r false">image</button>
+                <button class="r correct">img</button>
+                <button class="r false">picture</button>
+                <button class="r false">src</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément est utilisé pour créer une liste non ordonnée ?</p>
+            <div class="reponds">
+                <button class="r false">ol</button>
+                <button class="r false">li</button>
+                <button class="r false">list</button>
+                <button class="r correct">ul</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel attribut est utilisé pour définir une image de fond ?</p>
+            <div class="reponds">
+                <button class="r correct">background</button>
+                <button class="r false">src</button>
+                <button class="r false">href</button>
+                <button class="r false">alt</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément est utilisé pour créer un lien hypertexte ?</p>
+            <div class="reponds">
+                <button class="r correct">a</button> 
+                <button class="r false">link</button>
+                <button class="r false">href</button>
+                <button class="r false">url</button> 
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément est utilisé pour créer une liste ordonnée ?</p>
+            <div class="reponds" >
+                <button class="r correct">ol</button>
+                <button class="r false">ul</button>
+                <button class="r false">li</button>
+                <button class="r false">list</button> 
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-timer.js"></script>
+    <script src="débutanthtml.js"></script>
+    <script src="aos/aos.js"></script>
+    <script>
+        AOS.init({
+            easing: 'ease-in-out'
+        });
+    </script>
+</body>
+</html>

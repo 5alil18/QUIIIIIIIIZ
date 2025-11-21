@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="débutantcss.css">
+    <link rel="stylesheet" href="quiz-timer.css">
+    <link rel="stylesheet" href="aos/aos.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Quiz CSS Débutant</title>
+</head>
+<body>
+    <div class="orange"></div>
+    <div class="disactiver"></div>
+    <div></div>
+
+    <!-- Time Selection Modal -->
+    <div id="timeModal" class="time-modal">
+        <div class="time-modal-content">
+            <h2>Sélectionnez votre temps</h2>
+            <p>Choisissez le temps pour compléter le quiz:</p>
+            <div class="time-options">
+                <button class="time-btn" data-time="1" data-multiplier="1">1 minute (100% des points)</button>
+                <button class="time-btn" data-time="5" data-multiplier="0.3">5 minutes (30% des points)</button>
+                <button class="time-btn" data-time="7" data-multiplier="0.5">7 minutes (50% des points)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="timer" class="timer"></div>
+
+    <div id="conatainer">
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Que signifie CSS ?</p>
+            <div class="reponds">
+                <button class="r correct">Cascading Style Sheets</button>
+                <button class="r false">Creative Style Sheets</button>
+                <button class="r false">Computer Style Sheets</button>
+                <button class="r false">Colorful Style Sheets</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel attribut est utilisé pour appliquer un style en ligne ?</p>
+            <div class="reponds">
+                <button class="r correct">style</button>
+                <button class="r false">class</button>
+                <button class="r false">id</button>
+                <button class="r false">css</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel élément est utilisé pour lier une feuille de style externe ?</p>
+            <div class="reponds">
+                <button class="r correct">link</button>
+                <button class="r false">style</button>
+                <button class="r false">css</button>
+                <button class="r false">script</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel propriété CSS est utilisée pour changer la couleur de fond ?</p>
+            <div class="reponds">
+                <button class="r correct">background-color</button>
+                <button class="r false">color</button>
+                <button class="r false">bgcolor</button>
+                <button class="r false">background</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quelle propriété CSS est utilisée pour changer la taille de la police ?</p>
+            <div class="reponds">
+                <button class="r correct">font-size</button>
+                <button class="r false">text-size</button>
+                <button class="r false">size</button>
+                <button class="r false">font-style</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel sélecteur est utilisé pour cibler un élément avec un identifiant spécifique ?</p>
+            <div class="reponds">
+                <button class="r correct">#id</button>
+                <button class="r false">.id</button>
+                <button class="r false">id</button>
+                <button class="r false">*id</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quel sélecteur est utilisé pour cibler tous les éléments d'un type spécifique ?</p>
+            <div class="reponds">
+                <button class="r correct">nom de l'élément</button>
+                <button class="r false">#nom</button>
+                <button class="r false">.nom</button>
+                <button class="r false">*nom</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quelle propriété CSS est utilisée pour aligner le texte au centre ?</p>
+            <div class="reponds">
+                <button class="r correct">text-align</button>
+                <button class="r false">align</button>
+                <button class="r false">center</button>
+                <button class="r false">text-center</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-timer.js"></script>
+    <script src="débutantcss.js"></script>
+    <script src="aos/aos.js"></script>
+    <script>
+        AOS.init({
+            easing: 'ease-in-out'
+        });
+    </script>
+</body>
+</html>

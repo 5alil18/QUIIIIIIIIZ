@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="intermediarejs.css">
+    <link rel="stylesheet" href="quiz-timer.css">
+    <link rel="stylesheet" href="aos/aos.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Quiz JavaScript Intermédiaire</title>
+</head>
+<body>
+    <div class="orange"></div>
+    <div class="disactiver"></div>
+    <div></div>
+
+    <!-- Time Selection Modal -->
+    <div id="timeModal" class="time-modal">
+        <div class="time-modal-content">
+            <h2>Sélectionnez votre temps</h2>
+            <p>Choisissez le temps pour compléter le quiz:</p>
+            <div class="time-options">
+                <button class="time-btn" data-time="1" data-multiplier="1">1 minute (100% des points)</button>
+                <button class="time-btn" data-time="5" data-multiplier="0.3">5 minutes (30% des points)</button>
+                <button class="time-btn" data-time="7" data-multiplier="0.5">7 minutes (50% des points)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="timer" class="timer"></div>
+
+    <div id="conatainer">
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Quelle est la différence entre let et var ?</p>
+            <div class="reponds">
+                <button class="r correct">let a une portée de bloc, var une portée de fonction</button>
+                <button class="r false">let et var sont identiques</button>
+                <button class="r false">var est plus moderne que let</button>
+                <button class="r false">let ne peut pas être réassigné</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment créer une promesse en JavaScript ?</p>
+            <div class="reponds">
+                <button class="r correct">new Promise((resolve, reject) => {})</button>
+                <button class="r false">Promise.create(() => {})</button>
+                <button class="r false">async function()</button>
+                <button class="r false">await Promise()</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Qu'est-ce que le "destructuring" en JavaScript ?</p>
+            <div class="reponds">
+                <button class="r correct">Une syntaxe pour extraire des données d'objets ou tableaux</button>
+                <button class="r false">Une méthode pour supprimer des objets</button>
+                <button class="r false">Une façon de créer des objets</button>
+                <button class="r false">Un type de boucle</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment utiliser async/await ?</p>
+            <div class="reponds">
+                <button class="r correct">async function maFonction() { await promesse; }</button>
+                <button class="r false">function async() { await promesse; }</button>
+                <button class="r false">await function() { async promesse; }</button>
+                <button class="r false">function maFonction() { async await; }</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Qu'est-ce qu'une closure en JavaScript ?</p>
+            <div class="reponds">
+                <button class="r correct">Une fonction qui a accès aux variables de sa portée externe</button>
+                <button class="r false">Une fonction qui ferme le programme</button>
+                <button class="r false">Une méthode pour fermer un fichier</button>
+                <button class="r false">Un type de boucle fermée</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment copier un tableau en JavaScript ?</p>
+            <div class="reponds">
+                <button class="r correct">[...monTableau]</button>
+                <button class="r false">monTableau.copy()</button>
+                <button class="r false">new Array(monTableau)</button>
+                <button class="r false">Array.from()</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Qu'est-ce que le "hoisting" en JavaScript ?</p>
+            <div class="reponds">
+                <button class="r correct">Les déclarations sont déplacées en haut de leur portée</button>
+                <button class="r false">Une méthode pour élever des nombres</button>
+                <button class="r false">Un type de boucle</button>
+                <button class="r false">Une façon de trier un tableau</button>
+            </div>
+        </div>
+        <div class="qr" data-aos="zoom-in" data-aos-duration="1000">
+            <p>Comment gérer les erreurs en JavaScript ?</p>
+            <div class="reponds">
+                <button class="r correct">try { } catch(error) { }</button>
+                <button class="r false">if(error) { }</button>
+                <button class="r false">error.catch()</button>
+                <button class="r false">handle(error)</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-timer.js"></script>
+    <script src="intermediarejs.js"></script>
+    <script src="aos/aos.js"></script>
+    <script>
+        AOS.init({
+            easing: 'ease-in-out'
+        });
+    </script>
+</body>
+</html>
